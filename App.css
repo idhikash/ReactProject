@@ -1,0 +1,84 @@
+.App.css
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.title {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.dark {
+  background: #222;
+  color: white;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filters {
+  margin-bottom: 20px;
+}
+
+select, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.dark table {
+  background: #333;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.dark th, .dark td {
+  border: 1px solid #555;
+}
+
+th {
+  background: #4CAF50;
+  color: white;
+}
+
+.alert {
+  background: orange;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.details {
+  margin-top: 20px;
+  padding: 10px;
+  background: #e3f2fd;
+}
+
+.dark .details {
+  background: #444;
+}
+
+.comparison {
+  margin-top: 20px;
+}
